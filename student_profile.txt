@@ -1,0 +1,12 @@
+
+---------------------------------------
+        STUDENT PROFILE SYSTEM
+---------------------------------------
+Name: Pragya Sinha
+Roll No: 2501060120
+Course:  BCA (AI & DS)
+University: KR MANGALAM UNIVERSITY
+City: Delhi
+Age: 17
+Hobby: cooking & sketching
+---------------------------------------
